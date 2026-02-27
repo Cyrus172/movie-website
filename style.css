@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background: #e50914;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    background: #000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.hero {
+    background: url('https://via.placeholder.com/1200x400') no-repeat center;
+    background-size: cover;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.movies {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background: #222;
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+}
+
+.movie-card h3 {
+    padding: 10px;
+}
+
+footer {
+    background: #361212;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+.search-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.search-container input {
+    width: 60%;
+    max-width: 400px;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: #222;
+    color: rgb(241, 239, 239);
+    box-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
+    transition: 0.3s;
+}
+
+.search-container input:focus {
+    box-shadow: 0 0 15px #1b1414;
+}
+#historySection {
+    margin: 40px auto;
+    max-width: 900px;
+    text-align: center;
+}
+
+#historySection h2 {
+    font-size: 28px;
+    color: #1f0405;
+    margin-bottom: 20px;
+}
+
+#historyList .movie-card {
+    display: inline-block;
+    background: #222;
+    margin: 10px;
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#historyList .movie-card h3 {
+    margin: 5px 0;
+    font-size: 18px;
+    color: white;
+}
+
+#historyList .movie-card p {
+    font-size: 13px;
+    color: gray;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #e50914;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.movie-card {
+    background: #222;
+    width: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card img {
+    width: 100%;
+}
+
+.movie-card h3 {
+    padding: 10px;
+}
+
+.player-section {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+video {
+    width: 80%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #ff2a2a;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Watch</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<header>🎬 Movie Watch Website</header>
+
+<div class="movies">
+    <div class="movie-card" onclick="playMovie('movie1.mp4', 'Sample Movie 2')">
+        <h3>Sample Movie 1</h3>
+    </div>
+
+    <div class="movie-card" onclick="playMovie('movie2.mp4', 'Sample Movie 2')">
+        <img src="poster2.jpg">
+        <h3>Sample Movie 2</h3>
+    </div>
+</div>
+
+<div class="player-section" id="playerSection">
+    <h2 id="movieTitle"></h2>
+    <video id="moviePlayer" controls>
+        <source id="videoSource" src="" type="video/mp4">
+        Your browser does not support video.
+    </video>
+    <br>
+    <button onclick="closePlayer()">Close</button>
+</div>
+
+<script>
+function playMovie(file, title) {
+    document.getElementById("playerSection").style.display = "block";
+    document.getElementById("movieTitle").innerText = title;
+
+    let video = document.getElementById("moviePlayer");
+    let source = document.getElementById("videoSource");
+
+    source.src = file;
+    video.load();
+    video.play();
+}
+
+function closePlayer() {
+    let video = document.getElementById("moviePlayer");
+    video.pause();
+    document.getElementById("playerSection").style.display = "none";
+}
+</script>
+
+</body>
+</html>
